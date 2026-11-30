@@ -1,31 +1,67 @@
 {
-	"updated": "2026-11-29T03:08:30.609Z",
+	"updated": "2026-11-30T03:37:20.261Z",
 	"items": [
 		{
+			"type": "movie",
+			"status": "doing",
+			"title": "罗小黑战记",
+			"url": "https://movie.douban.com/subject/10477598/",
+			"rating": 5,
+			"comment": "好幸福，仿佛又回到了小学时光",
+			"date": "2026-11-29T11:32:33.000Z",
+			"cover": "covers/dad974a9d28d.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "女人就是女人",
+			"url": "https://movie.douban.com/subject/1293849/",
+			"date": "2026-11-29T10:04:24.000Z",
+			"cover": "covers/28d30a342acd.jpg"
+		},
+		{
+			"type": "book",
+			"status": "wish",
+			"title": "世界的水手",
+			"url": "https://book.douban.com/subject/27042798/",
+			"date": "2026-11-29T05:41:18.000Z",
+			"coverTried": "2026-11-30T03:37:19.921Z"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "法外之徒",
+			"url": "https://movie.douban.com/subject/1401588/",
+			"rating": 4,
+			"comment": "像一部纯粹的法式小说翻拍的电影，除了沉默的一分钟和三人的麦迪逊舞体现出了影像和声音独有的魅力，其它情节略显沉闷和无厘头，没有旁白的叙述可能会在中途睡着。（久违的资料馆，但旁边刷新出了神秘瞌睡老哥，开场5分钟就开始发出轻微的鼾声，但在上面提到的两个经典情节之前准时醒来并开始用手机录像==）",
+			"date": "2026-11-29T04:34:00.000Z",
+			"cover": "covers/d4d548e6b24e.jpg"
+		},
+		{
+			"cover": "covers/592340491522.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "洗澡",
 			"url": "https://movie.douban.com/subject/1303485/",
 			"rating": 5,
 			"comment": "结构不算工整，有些地方的情绪转折也略显生硬，但扛不住拍得太自然、太真实，每次响起我的太阳我都要流眼泪了，特别特别好。",
-			"date": "2026-11-28T15:40:56.000Z",
-			"cover": "covers/592340491522.jpg"
+			"date": "2026-11-28T15:40:56.000Z"
 		},
 		{
+			"coverTried": "2026-11-29T03:08:29.815Z",
 			"type": "book",
 			"status": "wish",
 			"title": "西湖六吊桥心中未遂",
 			"url": "https://book.douban.com/subject/6758608/",
-			"date": "2026-11-28T10:51:00.000Z",
-			"coverTried": "2026-11-29T03:08:29.815Z"
+			"date": "2026-11-28T10:51:00.000Z"
 		},
 		{
+			"coverTried": "2026-11-29T03:08:30.608Z",
 			"type": "book",
 			"status": "wish",
 			"title": "深渊大饭店",
 			"url": "https://book.douban.com/subject/38552885/",
-			"date": "2026-11-28T06:52:18.000Z",
-			"coverTried": "2026-11-29T03:08:30.608Z"
+			"date": "2026-11-28T06:52:18.000Z"
 		},
 		{
 			"coverTried": "2026-11-28T04:03:44.504Z",
