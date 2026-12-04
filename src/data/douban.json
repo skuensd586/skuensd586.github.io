@@ -1,79 +1,89 @@
 {
-	"updated": "2026-12-03T21:40:42.275Z",
+	"updated": "2026-12-04T11:09:19.321Z",
 	"items": [
 		{
+			"cover": "covers/dad974a9d28d.jpg",
+			"type": "movie",
+			"status": "done",
+			"title": "罗小黑战记",
+			"url": "https://movie.douban.com/subject/10477598/",
+			"rating": 5,
+			"comment": "好幸福，仿佛又回到了小学时光，什么时候再更新TT",
+			"date": "2026-12-04T10:34:19.000Z"
+		},
+		{
+			"cover": "covers/bbfad97e8ef3.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "时时刻刻",
 			"url": "https://movie.douban.com/subject/1305666/",
-			"date": "2026-12-03T18:30:54.000Z",
-			"cover": "covers/bbfad97e8ef3.jpg"
+			"date": "2026-12-03T18:30:54.000Z"
 		},
 		{
+			"coverTried": "2026-12-03T21:40:38.000Z",
 			"type": "book",
 			"status": "wish",
 			"title": "极权主义的起源",
 			"url": "https://book.douban.com/subject/3101021/",
-			"date": "2026-12-03T15:52:12.000Z",
-			"coverTried": "2026-12-03T21:40:38.000Z"
+			"date": "2026-12-03T15:52:12.000Z"
 		},
 		{
+			"coverTried": "2026-12-03T21:40:38.845Z",
 			"type": "book",
 			"status": "wish",
 			"title": "人的境况",
 			"url": "https://book.douban.com/subject/38483867/",
-			"date": "2026-12-03T14:11:06.000Z",
-			"coverTried": "2026-12-03T21:40:38.845Z"
+			"date": "2026-12-03T14:11:06.000Z"
 		},
 		{
+			"coverTried": "2026-12-03T21:40:39.613Z",
 			"type": "book",
 			"status": "done",
 			"title": "为什么长大？",
 			"url": "https://book.douban.com/subject/26769136/",
 			"rating": 4,
 			"comment": "最忍俊不禁的一段话：“太多的当代哲学因为与其他学科相孤立而受到了损害，这和早先的哲学大不相同。虽然没有一根线可以把这些学科全都串起来，我们还是可以看到哲学家所写的书和非哲学家所写的书之间的差异。大多数经验性的著作致力于厘清成年问题的某些方面。它们讨论何种教育模式更好，何种态度面对老年或政治活动新模式更加健康。它们表明关于人生意义的正确观点可以帮助士兵提高应对创伤的能力，或者帮助人们扩充财富，提升影响力。当你合上这些书的时候，会感到这些问题即使没有解决也总是有办法对付的。相反，哲学作品看起来只是把问题变得更复杂了。这有什么道理呢？”",
-			"date": "2026-12-03T14:10:36.000Z",
-			"coverTried": "2026-12-03T21:40:39.613Z"
+			"date": "2026-12-03T14:10:36.000Z"
 		},
 		{
+			"cover": "covers/9fe34023cb54.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "解释鸿沟",
 			"url": "https://movie.douban.com/subject/36876018/",
-			"date": "2026-12-02T14:55:56.000Z",
-			"cover": "covers/9fe34023cb54.jpg"
+			"date": "2026-12-02T14:55:56.000Z"
 		},
 		{
+			"cover": "covers/027153225416.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "五至七时的克莱奥",
 			"url": "https://movie.douban.com/subject/1294565/",
-			"date": "2026-12-02T14:06:19.000Z",
-			"cover": "covers/027153225416.jpg"
+			"date": "2026-12-02T14:06:19.000Z"
 		},
 		{
+			"coverTried": "2026-12-03T21:40:40.720Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "品味和颜色",
 			"url": "https://movie.douban.com/subject/30453787/",
-			"date": "2026-12-02T14:03:44.000Z",
-			"coverTried": "2026-12-03T21:40:40.720Z"
+			"date": "2026-12-02T14:03:44.000Z"
 		},
 		{
+			"cover": "covers/6af29d432f31.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "薄荷苏打水",
 			"url": "https://movie.douban.com/subject/1901678/",
-			"date": "2026-12-02T13:41:13.000Z",
-			"cover": "covers/6af29d432f31.jpg"
+			"date": "2026-12-02T13:41:13.000Z"
 		},
 		{
+			"coverTried": "2026-12-03T21:40:41.507Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "埃里克·候麦：少年心气",
 			"url": "https://movie.douban.com/subject/38386413/",
-			"date": "2026-12-01T15:15:22.000Z",
-			"coverTried": "2026-12-03T21:40:41.507Z"
+			"date": "2026-12-01T15:15:22.000Z"
 		},
 		{
 			"coverTried": "2026-12-01T11:02:52.846Z",
@@ -102,16 +112,6 @@
 			"title": "镜的第三乐章",
 			"url": "https://movie.douban.com/subject/36877209/",
 			"date": "2026-11-30T05:17:09.000Z"
-		},
-		{
-			"cover": "covers/dad974a9d28d.jpg",
-			"type": "movie",
-			"status": "doing",
-			"title": "罗小黑战记",
-			"url": "https://movie.douban.com/subject/10477598/",
-			"rating": 5,
-			"comment": "好幸福，仿佛又回到了小学时光",
-			"date": "2026-11-29T11:32:33.000Z"
 		},
 		{
 			"cover": "covers/28d30a342acd.jpg",
