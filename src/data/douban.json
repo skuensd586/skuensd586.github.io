@@ -1,21 +1,64 @@
 {
-	"updated": "2026-12-05T03:43:21.538Z",
+	"updated": "2026-12-06T03:22:38.749Z",
 	"items": [
 		{
+			"coverTried": "2026-12-03T21:40:40.720Z",
 			"type": "movie",
-			"status": "wish",
-			"title": "想去看海的女孩们",
-			"url": "https://movie.douban.com/subject/30286073/",
-			"date": "2026-12-04T15:11:43.000Z",
-			"cover": "covers/7e08451be95e.jpg"
+			"status": "done",
+			"title": "品味和颜色",
+			"url": "https://movie.douban.com/subject/30453787/",
+			"date": "2026-12-05T19:07:14.000Z"
 		},
 		{
 			"type": "movie",
 			"status": "wish",
+			"title": "薛宝钗，这个人",
+			"url": "https://www.douban.com/location/drama/38922023/",
+			"comment": "许愿来北京",
+			"date": "2026-12-05T18:50:33.000Z",
+			"coverTried": "2026-12-06T03:22:32.392Z"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "流浪者之歌",
+			"url": "https://movie.douban.com/subject/1303525/",
+			"rating": 5,
+			"comment": "无敌",
+			"date": "2026-12-05T17:39:35.000Z",
+			"cover": "covers/55cc1ee4a5d9.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "帕特森",
+			"url": "https://movie.douban.com/subject/26677495/",
+			"date": "2026-12-05T14:10:45.000Z",
+			"cover": "covers/11627965e6c5.jpg"
+		},
+		{
+			"type": "book",
+			"status": "wish",
+			"title": "向上的流动",
+			"url": "https://book.douban.com/subject/38941278/",
+			"date": "2026-12-05T09:06:25.000Z",
+			"coverTried": "2026-12-06T03:22:35.874Z"
+		},
+		{
+			"cover": "covers/7e08451be95e.jpg",
+			"type": "movie",
+			"status": "wish",
+			"title": "想去看海的女孩们",
+			"url": "https://movie.douban.com/subject/30286073/",
+			"date": "2026-12-04T15:11:43.000Z"
+		},
+		{
+			"cover": "covers/115f7180c301.jpg",
+			"type": "movie",
+			"status": "wish",
 			"title": "萨曼莎：一个美国女孩的假期",
 			"url": "https://movie.douban.com/subject/1947364/",
-			"date": "2026-12-04T15:11:06.000Z",
-			"cover": "covers/115f7180c301.jpg"
+			"date": "2026-12-04T15:11:06.000Z"
 		},
 		{
 			"cover": "covers/dad974a9d28d.jpg",
@@ -76,14 +119,6 @@
 			"title": "五至七时的克莱奥",
 			"url": "https://movie.douban.com/subject/1294565/",
 			"date": "2026-12-02T14:06:19.000Z"
-		},
-		{
-			"coverTried": "2026-12-03T21:40:40.720Z",
-			"type": "movie",
-			"status": "wish",
-			"title": "品味和颜色",
-			"url": "https://movie.douban.com/subject/30453787/",
-			"date": "2026-12-02T14:03:44.000Z"
 		},
 		{
 			"cover": "covers/6af29d432f31.jpg",
@@ -309,7 +344,7 @@
 			"date": "2026-11-22T06:53:41.000Z"
 		},
 		{
-			"coverTried": "2026-11-22T02:28:02.588Z",
+			"coverTried": "2026-12-06T03:22:38.748Z",
 			"type": "music",
 			"status": "done",
 			"title": "Rubber Soul",
