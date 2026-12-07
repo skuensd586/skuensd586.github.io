@@ -1,6 +1,14 @@
 {
-	"updated": "2026-12-06T03:22:38.749Z",
+	"updated": "2026-12-07T03:41:39.957Z",
 	"items": [
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "内陆帝国",
+			"url": "https://movie.douban.com/subject/1438734/",
+			"date": "2026-12-06T13:30:18.000Z",
+			"cover": "covers/dd4ee291efc1.jpg"
+		},
 		{
 			"coverTried": "2026-12-03T21:40:40.720Z",
 			"type": "movie",
@@ -10,39 +18,39 @@
 			"date": "2026-12-05T19:07:14.000Z"
 		},
 		{
+			"coverTried": "2026-12-06T03:22:32.392Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "薛宝钗，这个人",
 			"url": "https://www.douban.com/location/drama/38922023/",
 			"comment": "许愿来北京",
-			"date": "2026-12-05T18:50:33.000Z",
-			"coverTried": "2026-12-06T03:22:32.392Z"
+			"date": "2026-12-05T18:50:33.000Z"
 		},
 		{
+			"cover": "covers/55cc1ee4a5d9.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "流浪者之歌",
 			"url": "https://movie.douban.com/subject/1303525/",
 			"rating": 5,
 			"comment": "无敌",
-			"date": "2026-12-05T17:39:35.000Z",
-			"cover": "covers/55cc1ee4a5d9.jpg"
+			"date": "2026-12-05T17:39:35.000Z"
 		},
 		{
+			"cover": "covers/11627965e6c5.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "帕特森",
 			"url": "https://movie.douban.com/subject/26677495/",
-			"date": "2026-12-05T14:10:45.000Z",
-			"cover": "covers/11627965e6c5.jpg"
+			"date": "2026-12-05T14:10:45.000Z"
 		},
 		{
+			"coverTried": "2026-12-06T03:22:35.874Z",
 			"type": "book",
 			"status": "wish",
 			"title": "向上的流动",
 			"url": "https://book.douban.com/subject/38941278/",
-			"date": "2026-12-05T09:06:25.000Z",
-			"coverTried": "2026-12-06T03:22:35.874Z"
+			"date": "2026-12-05T09:06:25.000Z"
 		},
 		{
 			"cover": "covers/7e08451be95e.jpg",
@@ -335,7 +343,7 @@
 			"date": "2026-11-22T09:34:21.000Z"
 		},
 		{
-			"coverTried": "2026-11-23T02:56:58.513Z",
+			"coverTried": "2026-12-07T03:41:39.956Z",
 			"type": "music",
 			"status": "done",
 			"title": "Imagine",
