@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-07T03:41:39.957Z",
+	"updated": "2026-12-08T07:48:14.614Z",
 	"items": [
 		{
 			"type": "movie",
@@ -299,12 +299,12 @@
 			"date": "2026-11-25T02:54:30.000Z"
 		},
 		{
-			"coverTried": "2026-11-24T06:13:29.424Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "JO的一天：菲德拉篇",
 			"url": "https://movie.douban.com/subject/36308267/",
-			"date": "2026-11-24T05:08:28.000Z"
+			"date": "2026-11-24T05:08:28.000Z",
+			"cover": "covers/8429212eb8fb.jpg"
 		},
 		{
 			"cover": "covers/fe8c97b0be6f.jpg",
