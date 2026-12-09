@@ -1,13 +1,41 @@
 {
-	"updated": "2026-12-08T07:48:14.614Z",
+	"updated": "2026-12-09T06:55:21.569Z",
 	"items": [
 		{
+			"type": "book",
+			"status": "done",
+			"title": "见树又见林",
+			"url": "https://book.douban.com/subject/37030943/",
+			"rating": 5,
+			"comment": "写得太好了吧！要再读一遍并做读书笔记的程度",
+			"date": "2026-12-08T14:34:28.000Z",
+			"coverTried": "2026-12-09T06:55:19.144Z"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "只爱陌生人",
+			"url": "https://music.douban.com/subject/3590980/",
+			"rating": 5,
+			"comment": "最喜欢245",
+			"date": "2026-12-07T13:22:00.000Z",
+			"coverTried": "2026-12-09T06:55:20.928Z"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "夏日纪事",
+			"url": "https://movie.douban.com/subject/1421292/",
+			"date": "2026-12-07T10:08:00.000Z",
+			"cover": "covers/84621dc58205.jpg"
+		},
+		{
+			"cover": "covers/dd4ee291efc1.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "内陆帝国",
 			"url": "https://movie.douban.com/subject/1438734/",
-			"date": "2026-12-06T13:30:18.000Z",
-			"cover": "covers/dd4ee291efc1.jpg"
+			"date": "2026-12-06T13:30:18.000Z"
 		},
 		{
 			"coverTried": "2026-12-03T21:40:40.720Z",
@@ -33,7 +61,7 @@
 			"title": "流浪者之歌",
 			"url": "https://movie.douban.com/subject/1303525/",
 			"rating": 5,
-			"comment": "无敌",
+			"comment": "前半段更像诗，后半段更像小说，但是都拍出一种浑然天成的境界，近似于《百年孤独》的阅读体验，我们只能看着命运无可挽回地流经夜晚的草坪郊外的教堂繁华的大城市吉普赛人的营地，在火车鸣笛声中母亲死去而孩子出生，在婚礼宴会上父亲谋杀了他少年时的上帝，枪声响起的刹那一只白鸟盘旋，好像什么都没有改变。",
 			"date": "2026-12-05T17:39:35.000Z"
 		},
 		{
@@ -299,12 +327,12 @@
 			"date": "2026-11-25T02:54:30.000Z"
 		},
 		{
+			"cover": "covers/8429212eb8fb.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "JO的一天：菲德拉篇",
 			"url": "https://movie.douban.com/subject/36308267/",
-			"date": "2026-11-24T05:08:28.000Z",
-			"cover": "covers/8429212eb8fb.jpg"
+			"date": "2026-11-24T05:08:28.000Z"
 		},
 		{
 			"cover": "covers/fe8c97b0be6f.jpg",
