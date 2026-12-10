@@ -1,33 +1,77 @@
 {
-	"updated": "2026-12-09T06:55:21.569Z",
+	"updated": "2026-12-10T10:35:46.068Z",
 	"items": [
 		{
+			"type": "music",
+			"status": "done",
+			"title": "La bola negra (Original Motion Picture Soundtrack)",
+			"url": "https://music.douban.com/subject/38919036/",
+			"rating": 5,
+			"comment": "有时候和台词有点打架，单听每首都很有画面感啊，La nieve无敌了",
+			"date": "2026-12-10T04:14:23.000Z",
+			"cover": "covers/d79ba696b733.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "社会学是种武术",
+			"url": "https://movie.douban.com/subject/3013846/",
+			"date": "2026-12-10T03:30:17.000Z",
+			"coverTried": "2026-12-10T10:35:44.891Z"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "甘草披萨",
+			"url": "https://movie.douban.com/subject/34888057/",
+			"date": "2026-12-10T00:45:22.000Z",
+			"cover": "covers/b1ec79c5b323.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "昨天",
+			"url": "https://movie.douban.com/subject/1308086/",
+			"date": "2026-12-10T00:43:49.000Z",
+			"cover": "covers/63de8c4e62e7.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "黑球",
+			"url": "https://movie.douban.com/subject/37215318/",
+			"rating": 4,
+			"comment": "感觉还是一部需要事先做功课的影片，预设观众知道的背景都通过某些细节来呈现，因此我看拉片还更沉浸一点。其次是，虽然导演有意营造戏剧感，但不当的叙事安排使得这个部分与现代时间线之间存在断裂，使得本片既不是纯粹的史诗传记，也不是特别能调动人情绪的氛围同性片。抛开以上缺点，遗书、诗和剧本的多次重复设计得很好，很多画面都拍得像古典油画一样赏心悦目，也很喜欢雪山徒步的段落，在音乐的加持下非常有感觉。",
+			"date": "2026-12-09T17:58:11.000Z",
+			"cover": "covers/0f5ce247cf0a.jpg"
+		},
+		{
+			"coverTried": "2026-12-09T06:55:19.144Z",
 			"type": "book",
 			"status": "done",
 			"title": "见树又见林",
 			"url": "https://book.douban.com/subject/37030943/",
 			"rating": 5,
 			"comment": "写得太好了吧！要再读一遍并做读书笔记的程度",
-			"date": "2026-12-08T14:34:28.000Z",
-			"coverTried": "2026-12-09T06:55:19.144Z"
+			"date": "2026-12-08T14:34:28.000Z"
 		},
 		{
+			"coverTried": "2026-12-09T06:55:20.928Z",
 			"type": "music",
 			"status": "done",
 			"title": "只爱陌生人",
 			"url": "https://music.douban.com/subject/3590980/",
 			"rating": 5,
 			"comment": "最喜欢245",
-			"date": "2026-12-07T13:22:00.000Z",
-			"coverTried": "2026-12-09T06:55:20.928Z"
+			"date": "2026-12-07T13:22:00.000Z"
 		},
 		{
+			"cover": "covers/84621dc58205.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "夏日纪事",
 			"url": "https://movie.douban.com/subject/1421292/",
-			"date": "2026-12-07T10:08:00.000Z",
-			"cover": "covers/84621dc58205.jpg"
+			"date": "2026-12-07T10:08:00.000Z"
 		},
 		{
 			"cover": "covers/dd4ee291efc1.jpg",
