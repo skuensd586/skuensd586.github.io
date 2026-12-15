@@ -1,6 +1,30 @@
 {
-	"updated": "2026-12-14T10:05:10.138Z",
+	"updated": "2026-12-15T16:08:02.769Z",
 	"items": [
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "偷狗的完美方法",
+			"url": "https://movie.douban.com/subject/25834457/",
+			"date": "2026-12-15T07:45:37.000Z",
+			"cover": "covers/56952003a3bd.jpg"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "是名王菲",
+			"url": "https://music.douban.com/subject/39137738/",
+			"comment": "《尘埃》和《嘿》让人觉得王菲依然没有变老，《雾》真好听，也算是提前过年了:)\n\n一直在循环尘埃！",
+			"date": "2026-12-15T04:22:41.000Z"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "拉字至上  第一季",
+			"url": "https://movie.douban.com/subject/1397345/",
+			"date": "2026-12-14T16:13:56.000Z",
+			"cover": "covers/f08e577791f9.jpg"
+		},
 		{
 			"type": "music",
 			"status": "done",
@@ -8,56 +32,57 @@
 			"url": "https://music.douban.com/subject/4089084/",
 			"rating": 5,
 			"comment": "使人心情平静",
-			"date": "2026-12-14T04:08:57.000Z"
+			"date": "2026-12-14T04:08:57.000Z",
+			"cover": "covers/4c8e5c63471f.jpg"
 		},
 		{
+			"cover": "covers/08083d8e9d38.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "西力传",
 			"url": "https://movie.douban.com/subject/1293846/",
-			"date": "2026-12-14T04:08:03.000Z",
-			"cover": "covers/08083d8e9d38.jpg"
+			"date": "2026-12-14T04:08:03.000Z"
 		},
 		{
+			"cover": "covers/34a243f290bf.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "大撒把",
 			"url": "https://movie.douban.com/subject/1309235/",
-			"date": "2026-12-14T03:47:13.000Z",
-			"cover": "covers/34a243f290bf.jpg"
+			"date": "2026-12-14T03:47:13.000Z"
 		},
 		{
+			"cover": "covers/2429c8a2a842.jpg",
 			"type": "movie",
 			"status": "doing",
 			"title": "双峰  第二季",
 			"url": "https://movie.douban.com/subject/3022764/",
 			"comment": "？？？",
-			"date": "2026-12-13T17:20:26.000Z",
-			"cover": "covers/2429c8a2a842.jpg"
+			"date": "2026-12-13T17:20:26.000Z"
 		},
 		{
+			"coverTried": "2026-12-14T10:05:08.679Z",
 			"type": "book",
 			"status": "wish",
 			"title": "淺談",
 			"url": "https://book.douban.com/subject/35183835/",
-			"date": "2026-12-13T15:29:40.000Z",
-			"coverTried": "2026-12-14T10:05:08.679Z"
+			"date": "2026-12-13T15:29:40.000Z"
 		},
 		{
+			"cover": "covers/01913c7579c5.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "沧海琴声",
 			"url": "https://movie.douban.com/subject/36575404/",
-			"date": "2026-12-13T05:27:39.000Z",
-			"cover": "covers/01913c7579c5.jpg"
+			"date": "2026-12-13T05:27:39.000Z"
 		},
 		{
+			"cover": "covers/53a51501dce9.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "电动维纳斯",
 			"url": "https://movie.douban.com/subject/37193887/",
-			"date": "2026-12-12T17:25:33.000Z",
-			"cover": "covers/53a51501dce9.jpg"
+			"date": "2026-12-12T17:25:33.000Z"
 		},
 		{
 			"cover": "covers/ad987bc59730.jpg",
