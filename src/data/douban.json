@@ -1,13 +1,38 @@
 {
-	"updated": "2026-12-16T09:55:20.673Z",
+	"updated": "2026-12-17T02:38:51.118Z",
 	"items": [
 		{
 			"type": "movie",
 			"status": "wish",
+			"title": "沃纳·赫尔佐格：激进梦想家",
+			"url": "https://movie.douban.com/subject/36070744/",
+			"date": "2026-12-17T02:07:52.000Z",
+			"cover": "covers/970c8daf716e.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "杀戮演绎",
+			"url": "https://movie.douban.com/subject/11538029/",
+			"date": "2026-12-17T02:04:01.000Z",
+			"cover": "covers/f4bb26231a9c.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "半生缘",
+			"url": "https://movie.douban.com/subject/1299624/",
+			"rating": 4,
+			"date": "2026-12-16T13:02:32.000Z",
+			"cover": "covers/8c03238d4276.jpg"
+		},
+		{
+			"cover": "covers/428a82ecfb5e.jpg",
+			"type": "movie",
+			"status": "wish",
 			"title": "横道世之介",
 			"url": "https://movie.douban.com/subject/10484041/",
-			"date": "2026-12-15T16:14:43.000Z",
-			"cover": "covers/428a82ecfb5e.jpg"
+			"date": "2026-12-15T16:14:43.000Z"
 		},
 		{
 			"cover": "covers/56952003a3bd.jpg",
@@ -23,7 +48,8 @@
 			"title": "是名王菲",
 			"url": "https://music.douban.com/subject/39137738/",
 			"comment": "《尘埃》和《嘿》让人觉得王菲依然没有变老，《雾》真好听，也算是提前过年了:)\n\n一直在循环尘埃！",
-			"date": "2026-12-15T04:22:41.000Z"
+			"date": "2026-12-15T04:22:41.000Z",
+			"cover": "covers/fe0866fb8a65.jpg"
 		},
 		{
 			"cover": "covers/f08e577791f9.jpg",
@@ -359,7 +385,7 @@
 			"date": "2026-12-01T15:15:22.000Z"
 		},
 		{
-			"coverTried": "2026-12-01T11:02:52.846Z",
+			"coverTried": "2026-12-17T02:38:51.117Z",
 			"type": "music",
 			"status": "done",
 			"title": "将爱",
