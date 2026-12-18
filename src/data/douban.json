@@ -1,30 +1,59 @@
 {
-	"updated": "2026-12-17T02:38:51.118Z",
+	"updated": "2026-12-18T01:37:47.201Z",
 	"items": [
 		{
+			"type": "music",
+			"status": "done",
+			"title": "讓我想一想",
+			"url": "https://music.douban.com/subject/1788941/",
+			"rating": 5,
+			"comment": "让我想一想……然后一直想了这么多！",
+			"date": "2026-12-17T07:46:07.000Z",
+			"cover": "covers/9fdac40f0d62.jpg"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "Groupies 吉他手",
+			"url": "https://music.douban.com/subject/1394549/",
+			"rating": 5,
+			"comment": "并非只有清新的感觉",
+			"date": "2026-12-17T07:03:54.000Z",
+			"cover": "covers/d12ed6cba181.jpg"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "还是会寂寞",
+			"url": "https://music.douban.com/subject/1394547/",
+			"rating": 5,
+			"comment": "每首都好听！",
+			"date": "2026-12-17T04:43:02.000Z"
+		},
+		{
+			"cover": "covers/970c8daf716e.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "沃纳·赫尔佐格：激进梦想家",
 			"url": "https://movie.douban.com/subject/36070744/",
-			"date": "2026-12-17T02:07:52.000Z",
-			"cover": "covers/970c8daf716e.jpg"
+			"date": "2026-12-17T02:07:52.000Z"
 		},
 		{
+			"cover": "covers/f4bb26231a9c.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "杀戮演绎",
 			"url": "https://movie.douban.com/subject/11538029/",
-			"date": "2026-12-17T02:04:01.000Z",
-			"cover": "covers/f4bb26231a9c.jpg"
+			"date": "2026-12-17T02:04:01.000Z"
 		},
 		{
+			"cover": "covers/8c03238d4276.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "半生缘",
 			"url": "https://movie.douban.com/subject/1299624/",
 			"rating": 4,
-			"date": "2026-12-16T13:02:32.000Z",
-			"cover": "covers/8c03238d4276.jpg"
+			"date": "2026-12-16T13:02:32.000Z"
 		},
 		{
 			"cover": "covers/428a82ecfb5e.jpg",
@@ -43,13 +72,13 @@
 			"date": "2026-12-15T07:45:37.000Z"
 		},
 		{
+			"cover": "covers/fe0866fb8a65.jpg",
 			"type": "music",
 			"status": "done",
 			"title": "是名王菲",
 			"url": "https://music.douban.com/subject/39137738/",
 			"comment": "《尘埃》和《嘿》让人觉得王菲依然没有变老，《雾》真好听，也算是提前过年了:)\n\n一直在循环尘埃！",
-			"date": "2026-12-15T04:22:41.000Z",
-			"cover": "covers/fe0866fb8a65.jpg"
+			"date": "2026-12-15T04:22:41.000Z"
 		},
 		{
 			"cover": "covers/f08e577791f9.jpg",
@@ -250,7 +279,7 @@
 			"date": "2026-12-06T13:30:18.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:40.720Z",
+			"coverTried": "2026-12-18T01:37:43.785Z",
 			"type": "movie",
 			"status": "done",
 			"title": "品味和颜色",
@@ -327,7 +356,7 @@
 			"date": "2026-12-03T18:30:54.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:38.000Z",
+			"coverTried": "2026-12-18T01:37:44.600Z",
 			"type": "book",
 			"status": "wish",
 			"title": "极权主义的起源",
@@ -335,7 +364,7 @@
 			"date": "2026-12-03T15:52:12.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:38.845Z",
+			"coverTried": "2026-12-18T01:37:45.356Z",
 			"type": "book",
 			"status": "wish",
 			"title": "人的境况",
@@ -343,7 +372,7 @@
 			"date": "2026-12-03T14:11:06.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:39.613Z",
+			"coverTried": "2026-12-18T01:37:46.107Z",
 			"type": "book",
 			"status": "done",
 			"title": "为什么长大？",
@@ -377,7 +406,7 @@
 			"date": "2026-12-02T13:41:13.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:41.507Z",
+			"coverTried": "2026-12-18T01:37:46.457Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "埃里克·候麦：少年心气",
@@ -620,7 +649,7 @@
 			"date": "2026-11-19T15:26:46.000Z"
 		},
 		{
-			"coverTried": "2026-12-03T21:40:42.274Z",
+			"coverTried": "2026-12-18T01:37:47.201Z",
 			"type": "book",
 			"status": "done",
 			"title": "20世纪简史",
