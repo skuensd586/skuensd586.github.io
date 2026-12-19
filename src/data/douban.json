@@ -1,5 +1,5 @@
 {
-	"updated": "2026-12-18T01:37:47.201Z",
+	"updated": "2026-12-19T01:29:00.894Z",
 	"items": [
 		{
 			"type": "music",
@@ -28,7 +28,8 @@
 			"url": "https://music.douban.com/subject/1394547/",
 			"rating": 5,
 			"comment": "每首都好听！",
-			"date": "2026-12-17T04:43:02.000Z"
+			"date": "2026-12-17T04:43:02.000Z",
+			"coverTried": "2026-12-19T01:29:00.893Z"
 		},
 		{
 			"cover": "covers/970c8daf716e.jpg",
