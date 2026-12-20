@@ -1,35 +1,106 @@
 {
-	"updated": "2026-12-19T01:29:00.894Z",
+	"updated": "2026-12-20T01:15:56.589Z",
 	"items": [
 		{
+			"type": "movie",
+			"status": "wish",
+			"title": "朝圣",
+			"url": "https://movie.douban.com/subject/36575268/",
+			"date": "2026-12-19T13:45:56.000Z",
+			"cover": "covers/110e30dc9cd8.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "九三年夏天",
+			"url": "https://movie.douban.com/subject/26979007/",
+			"date": "2026-12-19T13:45:49.000Z",
+			"cover": "covers/f23084d78e2d.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "阿尔卡拉斯",
+			"url": "https://movie.douban.com/subject/35038640/",
+			"rating": 5,
+			"comment": "真实发生的故事和经验，不主题先行但自然流畅的叙事节奏，多用近景的手持镜头、视点在家庭成员之间的来回切换、演员的“表演”……这一切真切地传达出了影片中人与人、人与土地之间的情感，使观众得以“不受拉扯而感觉共振”，兼具社会性、艺术性和人文关怀的影片，能看到这么好的映后也好幸福TT",
+			"date": "2026-12-19T13:44:15.000Z",
+			"cover": "covers/6ea42c47cd1d.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "复仇者联盟5",
+			"url": "https://movie.douban.com/subject/36011202/",
+			"rating": 2,
+			"comment": "看困了",
+			"date": "2026-12-19T08:24:49.000Z",
+			"cover": "covers/add89982e901.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "十分钟年华老去：小号篇",
+			"url": "https://movie.douban.com/subject/1291563/",
+			"date": "2026-12-18T19:04:01.000Z",
+			"cover": "covers/9aeeb20718cd.jpg"
+		},
+		{
+			"cover": "covers/11627965e6c5.jpg",
+			"type": "movie",
+			"status": "done",
+			"title": "帕特森",
+			"url": "https://movie.douban.com/subject/26677495/",
+			"rating": 3,
+			"comment": "和地球之夜怎么除了职业设定完全不像，比完美的日子平了更多，没get到音乐想营造的气氛，paterson写的诗也感觉一般般",
+			"date": "2026-12-18T17:14:20.000Z"
+		},
+		{
+			"type": "book",
+			"status": "done",
+			"title": "我的帝王生涯",
+			"url": "https://book.douban.com/subject/37050140/",
+			"rating": 4,
+			"date": "2026-12-18T09:20:45.000Z",
+			"coverTried": "2026-12-20T01:15:56.284Z"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "纸老虎",
+			"url": "https://movie.douban.com/subject/37100986/",
+			"date": "2026-12-18T03:20:26.000Z",
+			"cover": "covers/4673db6fbd8d.jpg"
+		},
+		{
+			"cover": "covers/9fdac40f0d62.jpg",
 			"type": "music",
 			"status": "done",
 			"title": "讓我想一想",
 			"url": "https://music.douban.com/subject/1788941/",
 			"rating": 5,
 			"comment": "让我想一想……然后一直想了这么多！",
-			"date": "2026-12-17T07:46:07.000Z",
-			"cover": "covers/9fdac40f0d62.jpg"
+			"date": "2026-12-17T07:46:07.000Z"
 		},
 		{
+			"cover": "covers/d12ed6cba181.jpg",
 			"type": "music",
 			"status": "done",
 			"title": "Groupies 吉他手",
 			"url": "https://music.douban.com/subject/1394549/",
 			"rating": 5,
 			"comment": "并非只有清新的感觉",
-			"date": "2026-12-17T07:03:54.000Z",
-			"cover": "covers/d12ed6cba181.jpg"
+			"date": "2026-12-17T07:03:54.000Z"
 		},
 		{
+			"coverTried": "2026-12-19T01:29:00.893Z",
 			"type": "music",
 			"status": "done",
 			"title": "还是会寂寞",
 			"url": "https://music.douban.com/subject/1394547/",
 			"rating": 5,
 			"comment": "每首都好听！",
-			"date": "2026-12-17T04:43:02.000Z",
-			"coverTried": "2026-12-19T01:29:00.893Z"
+			"date": "2026-12-17T04:43:02.000Z"
 		},
 		{
 			"cover": "covers/970c8daf716e.jpg",
@@ -305,14 +376,6 @@
 			"rating": 5,
 			"comment": "前半段更像诗，后半段更像小说，但是都拍出一种浑然天成的境界，近似于《百年孤独》的阅读体验，我们只能看着命运无可挽回地流经夜晚的草坪郊外的教堂繁华的大城市吉普赛人的营地，在火车鸣笛声中母亲死去而孩子出生，在婚礼宴会上父亲谋杀了他少年时的上帝，枪声响起的刹那一只白鸟盘旋，好像什么都没有改变。",
 			"date": "2026-12-05T17:39:35.000Z"
-		},
-		{
-			"cover": "covers/11627965e6c5.jpg",
-			"type": "movie",
-			"status": "wish",
-			"title": "帕特森",
-			"url": "https://movie.douban.com/subject/26677495/",
-			"date": "2026-12-05T14:10:45.000Z"
 		},
 		{
 			"coverTried": "2026-12-06T03:22:35.874Z",
