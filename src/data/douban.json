@@ -1,49 +1,68 @@
 {
-	"updated": "2026-12-20T01:15:56.589Z",
+	"updated": "2026-12-21T01:25:55.199Z",
 	"items": [
 		{
+			"type": "movie",
+			"status": "done",
+			"title": "地下",
+			"url": "https://movie.douban.com/subject/1292206/",
+			"comment": "还需要再看一遍",
+			"date": "2026-12-20T11:58:22.000Z",
+			"cover": "covers/6d79bfc6a860.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "旅行",
+			"url": "https://movie.douban.com/subject/1417911/",
+			"rating": 4,
+			"comment": "用少年的寻父之旅追溯拉丁美洲的土地和记忆，但和政治隐喻的部分融合得不是特别好，更喜欢前半段",
+			"date": "2026-12-20T05:02:54.000Z",
+			"cover": "covers/a84b064365d9.jpg"
+		},
+		{
+			"cover": "covers/110e30dc9cd8.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "朝圣",
 			"url": "https://movie.douban.com/subject/36575268/",
-			"date": "2026-12-19T13:45:56.000Z",
-			"cover": "covers/110e30dc9cd8.jpg"
+			"date": "2026-12-19T13:45:56.000Z"
 		},
 		{
+			"cover": "covers/f23084d78e2d.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "九三年夏天",
 			"url": "https://movie.douban.com/subject/26979007/",
-			"date": "2026-12-19T13:45:49.000Z",
-			"cover": "covers/f23084d78e2d.jpg"
+			"date": "2026-12-19T13:45:49.000Z"
 		},
 		{
+			"cover": "covers/6ea42c47cd1d.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "阿尔卡拉斯",
 			"url": "https://movie.douban.com/subject/35038640/",
 			"rating": 5,
 			"comment": "真实发生的故事和经验，不主题先行但自然流畅的叙事节奏，多用近景的手持镜头、视点在家庭成员之间的来回切换、演员的“表演”……这一切真切地传达出了影片中人与人、人与土地之间的情感，使观众得以“不受拉扯而感觉共振”，兼具社会性、艺术性和人文关怀的影片，能看到这么好的映后也好幸福TT",
-			"date": "2026-12-19T13:44:15.000Z",
-			"cover": "covers/6ea42c47cd1d.jpg"
+			"date": "2026-12-19T13:44:15.000Z"
 		},
 		{
+			"cover": "covers/add89982e901.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "复仇者联盟5",
 			"url": "https://movie.douban.com/subject/36011202/",
 			"rating": 2,
 			"comment": "看困了",
-			"date": "2026-12-19T08:24:49.000Z",
-			"cover": "covers/add89982e901.jpg"
+			"date": "2026-12-19T08:24:49.000Z"
 		},
 		{
+			"cover": "covers/9aeeb20718cd.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "十分钟年华老去：小号篇",
 			"url": "https://movie.douban.com/subject/1291563/",
-			"date": "2026-12-18T19:04:01.000Z",
-			"cover": "covers/9aeeb20718cd.jpg"
+			"date": "2026-12-18T19:04:01.000Z"
 		},
 		{
 			"cover": "covers/11627965e6c5.jpg",
@@ -56,21 +75,21 @@
 			"date": "2026-12-18T17:14:20.000Z"
 		},
 		{
+			"coverTried": "2026-12-20T01:15:56.284Z",
 			"type": "book",
 			"status": "done",
 			"title": "我的帝王生涯",
 			"url": "https://book.douban.com/subject/37050140/",
 			"rating": 4,
-			"date": "2026-12-18T09:20:45.000Z",
-			"coverTried": "2026-12-20T01:15:56.284Z"
+			"date": "2026-12-18T09:20:45.000Z"
 		},
 		{
+			"cover": "covers/4673db6fbd8d.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "纸老虎",
 			"url": "https://movie.douban.com/subject/37100986/",
-			"date": "2026-12-18T03:20:26.000Z",
-			"cover": "covers/4673db6fbd8d.jpg"
+			"date": "2026-12-18T03:20:26.000Z"
 		},
 		{
 			"cover": "covers/9fdac40f0d62.jpg",
@@ -359,7 +378,7 @@
 			"date": "2026-12-05T19:07:14.000Z"
 		},
 		{
-			"coverTried": "2026-12-06T03:22:32.392Z",
+			"coverTried": "2026-12-21T01:25:52.553Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "薛宝钗，这个人",
@@ -378,7 +397,7 @@
 			"date": "2026-12-05T17:39:35.000Z"
 		},
 		{
-			"coverTried": "2026-12-06T03:22:35.874Z",
+			"coverTried": "2026-12-21T01:25:53.573Z",
 			"type": "book",
 			"status": "wish",
 			"title": "向上的流动",
@@ -685,7 +704,7 @@
 			"date": "2026-11-22T06:53:41.000Z"
 		},
 		{
-			"coverTried": "2026-12-06T03:22:38.748Z",
+			"coverTried": "2026-12-21T01:25:55.198Z",
 			"type": "music",
 			"status": "done",
 			"title": "Rubber Soul",
