@@ -1,6 +1,26 @@
 {
-	"updated": "2026-12-23T02:41:02.304Z",
+	"updated": "2026-12-24T02:50:36.194Z",
 	"items": [
+		{
+			"type": "movie",
+			"status": "done",
+			"title": "双峰：与火同行",
+			"url": "https://movie.douban.com/subject/1303472/",
+			"rating": 3,
+			"comment": "林奇你是不是每天晚上都做噩梦",
+			"date": "2026-12-23T17:52:58.000Z",
+			"cover": "covers/bf84a3ef253f.jpg"
+		},
+		{
+			"cover": "covers/2429c8a2a842.jpg",
+			"type": "movie",
+			"status": "done",
+			"title": "双峰  第二季",
+			"url": "https://movie.douban.com/subject/3022764/",
+			"rating": 4,
+			"comment": "🤔→😢→😟→🤯🤯🤯",
+			"date": "2026-12-23T07:15:01.000Z"
+		},
 		{
 			"cover": "covers/d35e109bdb24.jpg",
 			"type": "movie",
@@ -212,15 +232,6 @@
 			"title": "大撒把",
 			"url": "https://movie.douban.com/subject/1309235/",
 			"date": "2026-12-14T03:47:13.000Z"
-		},
-		{
-			"cover": "covers/2429c8a2a842.jpg",
-			"type": "movie",
-			"status": "doing",
-			"title": "双峰  第二季",
-			"url": "https://movie.douban.com/subject/3022764/",
-			"comment": "？？？",
-			"date": "2026-12-13T17:20:26.000Z"
 		},
 		{
 			"coverTried": "2026-12-14T10:05:08.679Z",
