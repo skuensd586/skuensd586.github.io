@@ -1,31 +1,49 @@
 {
-	"updated": "2026-12-25T02:41:23.771Z",
+	"updated": "2026-12-27T01:45:22.258Z",
 	"items": [
 		{
+			"type": "movie",
+			"status": "doing",
+			"title": "哈利·波特与魔法石",
+			"url": "https://movie.douban.com/subject/36343738/",
+			"rating": 3,
+			"date": "2026-12-26T17:15:23.000Z",
+			"cover": "covers/344b51ea0791.jpg"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "CONNECTION",
+			"url": "https://music.douban.com/subject/35634069/",
+			"rating": 5,
+			"comment": "发觉数摇带给我的或许是一种微妙的、平静的控制感，节奏不断违背预期，但你只需要跟随流水一般的律动前进，前进……",
+			"date": "2026-12-25T09:00:24.000Z"
+		},
+		{
+			"cover": "covers/839df7f58c91.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "德国玖零",
 			"url": "https://movie.douban.com/subject/1401590/",
-			"date": "2026-12-24T13:51:07.000Z",
-			"cover": "covers/839df7f58c91.jpg"
+			"date": "2026-12-24T13:51:07.000Z"
 		},
 		{
+			"cover": "covers/7d2ecd79a3ef.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "东京教父",
 			"url": "https://movie.douban.com/subject/1310177/",
 			"rating": 4,
 			"comment": "O Holy Night🎵",
-			"date": "2026-12-24T13:38:17.000Z",
-			"cover": "covers/7d2ecd79a3ef.jpg"
+			"date": "2026-12-24T13:38:17.000Z"
 		},
 		{
+			"cover": "covers/ddf8a12781cf.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "杀妻总动员",
 			"url": "https://movie.douban.com/subject/1308841/",
-			"date": "2026-12-24T04:16:36.000Z",
-			"cover": "covers/ddf8a12781cf.jpg"
+			"date": "2026-12-24T04:16:36.000Z"
 		},
 		{
 			"cover": "covers/bf84a3ef253f.jpg",
@@ -302,7 +320,7 @@
 			"date": "2026-12-12T10:14:48.000Z"
 		},
 		{
-			"coverTried": "2026-12-12T11:55:19.579Z",
+			"coverTried": "2026-12-27T01:45:19.895Z",
 			"type": "book",
 			"status": "wish",
 			"title": "中国社会学文选（上下）",
@@ -310,7 +328,7 @@
 			"date": "2026-12-12T09:47:54.000Z"
 		},
 		{
-			"coverTried": "2026-12-12T11:55:20.346Z",
+			"coverTried": "2026-12-27T01:45:20.720Z",
 			"type": "book",
 			"status": "wish",
 			"title": "身着狮皮",
@@ -622,7 +640,7 @@
 			"date": "2026-11-28T06:52:18.000Z"
 		},
 		{
-			"coverTried": "2026-12-12T11:55:21.508Z",
+			"coverTried": "2026-12-27T01:45:21.626Z",
 			"type": "book",
 			"status": "done",
 			"title": "死于威尼斯",
