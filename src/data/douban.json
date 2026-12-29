@@ -1,13 +1,64 @@
 {
-	"updated": "2026-12-28T02:16:20.078Z",
+	"updated": "2026-12-29T04:18:28.095Z",
 	"items": [
 		{
 			"type": "movie",
 			"status": "wish",
+			"title": "梅尔罗斯",
+			"url": "https://movie.douban.com/subject/26985973/",
+			"comment": "活过期末就看这个……",
+			"date": "2026-12-28T18:15:41.000Z",
+			"cover": "covers/142a68534873.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "只见树木，不见森林",
+			"url": "https://movie.douban.com/subject/2265980/",
+			"date": "2026-12-28T18:10:43.000Z",
+			"cover": "covers/cebce79efc7b.jpg"
+		},
+		{
+			"type": "movie",
+			"status": "wish",
+			"title": "全面退化的人格",
+			"url": "https://movie.douban.com/subject/1901896/",
+			"date": "2026-12-28T18:08:38.000Z",
+			"coverTried": "2026-12-29T04:18:22.760Z"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "Patch",
+			"url": "https://music.douban.com/subject/37466777/",
+			"rating": 5,
+			"comment": "不知不觉",
+			"date": "2026-12-28T11:18:35.000Z"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "Days Gone",
+			"url": "https://music.douban.com/subject/36653052/",
+			"rating": 4,
+			"comment": "简介写得真的好，音乐在认真传递感觉，比connection沉重一些",
+			"date": "2026-12-28T10:29:32.000Z"
+		},
+		{
+			"type": "music",
+			"status": "done",
+			"title": "菊花夜行军",
+			"url": "https://music.douban.com/subject/1920130/",
+			"rating": 5,
+			"date": "2026-12-28T09:40:07.000Z"
+		},
+		{
+			"cover": "covers/10d7b082ba32.jpg",
+			"type": "movie",
+			"status": "wish",
 			"title": "诗人",
 			"url": "https://movie.douban.com/subject/36207047/",
-			"date": "2026-12-27T19:06:47.000Z",
-			"cover": "covers/10d7b082ba32.jpg"
+			"date": "2026-12-27T19:06:47.000Z"
 		},
 		{
 			"type": "music",
@@ -19,13 +70,13 @@
 			"date": "2026-12-27T14:14:13.000Z"
 		},
 		{
+			"cover": "covers/159b44c1527c.jpg",
 			"type": "movie",
 			"status": "done",
 			"title": "乡愁",
 			"url": "https://movie.douban.com/subject/1291556/",
 			"comment": "对不起我的第一部塔，太困了，都没法用欣赏画面来唤醒自己，背景音像白噪音一样更加速了我的困意zzz",
-			"date": "2026-12-27T04:50:40.000Z",
-			"cover": "covers/159b44c1527c.jpg"
+			"date": "2026-12-27T04:50:40.000Z"
 		},
 		{
 			"cover": "covers/344b51ea0791.jpg",
@@ -304,7 +355,7 @@
 			"date": "2026-12-14T03:47:13.000Z"
 		},
 		{
-			"coverTried": "2026-12-14T10:05:08.679Z",
+			"coverTried": "2026-12-29T04:18:25.251Z",
 			"type": "book",
 			"status": "wish",
 			"title": "淺談",
@@ -622,7 +673,7 @@
 			"date": "2026-11-29T10:04:24.000Z"
 		},
 		{
-			"coverTried": "2026-12-14T10:05:10.136Z",
+			"coverTried": "2026-12-29T04:18:26.678Z",
 			"type": "book",
 			"status": "wish",
 			"title": "世界的水手",
@@ -676,7 +727,7 @@
 			"date": "2026-11-27T12:13:04.000Z"
 		},
 		{
-			"coverTried": "2026-12-11T11:40:07.337Z",
+			"coverTried": "2026-12-29T04:18:27.946Z",
 			"type": "music",
 			"status": "done",
 			"title": "梦想家 The Dreamer",
