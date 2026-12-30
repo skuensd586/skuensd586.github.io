@@ -1,30 +1,30 @@
 {
-	"updated": "2026-12-29T04:18:28.095Z",
+	"updated": "2026-12-30T02:53:04.065Z",
 	"items": [
 		{
+			"cover": "covers/142a68534873.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "梅尔罗斯",
 			"url": "https://movie.douban.com/subject/26985973/",
 			"comment": "活过期末就看这个……",
-			"date": "2026-12-28T18:15:41.000Z",
-			"cover": "covers/142a68534873.jpg"
+			"date": "2026-12-28T18:15:41.000Z"
 		},
 		{
+			"cover": "covers/cebce79efc7b.jpg",
 			"type": "movie",
 			"status": "wish",
 			"title": "只见树木，不见森林",
 			"url": "https://movie.douban.com/subject/2265980/",
-			"date": "2026-12-28T18:10:43.000Z",
-			"cover": "covers/cebce79efc7b.jpg"
+			"date": "2026-12-28T18:10:43.000Z"
 		},
 		{
+			"coverTried": "2026-12-29T04:18:22.760Z",
 			"type": "movie",
 			"status": "wish",
 			"title": "全面退化的人格",
 			"url": "https://movie.douban.com/subject/1901896/",
-			"date": "2026-12-28T18:08:38.000Z",
-			"coverTried": "2026-12-29T04:18:22.760Z"
+			"date": "2026-12-28T18:08:38.000Z"
 		},
 		{
 			"type": "music",
@@ -33,7 +33,8 @@
 			"url": "https://music.douban.com/subject/37466777/",
 			"rating": 5,
 			"comment": "不知不觉",
-			"date": "2026-12-28T11:18:35.000Z"
+			"date": "2026-12-28T11:18:35.000Z",
+			"coverTried": "2026-12-30T02:53:02.252Z"
 		},
 		{
 			"type": "music",
@@ -67,7 +68,8 @@
 			"url": "https://music.douban.com/subject/37650855/",
 			"rating": 5,
 			"comment": "好想听现场",
-			"date": "2026-12-27T14:14:13.000Z"
+			"date": "2026-12-27T14:14:13.000Z",
+			"coverTried": "2026-12-30T02:53:03.869Z"
 		},
 		{
 			"cover": "covers/159b44c1527c.jpg",
